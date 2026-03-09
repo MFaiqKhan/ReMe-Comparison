@@ -1,0 +1,41 @@
+# Environment variables (contains API keys)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# ReMe memories (may contain sensitive data)
+memories/
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results (you may want to commit these)
+# Uncomment if you want to exclude generated reports:
+# results/
+
+LINKEDIN_POST.md
+
+setup.bat
+setup.sh
+
+logs
+ReMe
+.reme
+
+

@@ -1,0 +1,13 @@
+# Core dependencies
+openai>=1.0.0
+python-dotenv>=1.0.0
+colorama>=0.4.6
+
+# ReMe Light - file-based memory system
+# Install from source (recommended):
+# git clone https://github.com/agentscope-ai/ReMe.git
+# cd ReMe
+pip install -e ".[light]"
+
+# Or install from PyPI (if available):
+# reme-ai[light]>=0.3.0
